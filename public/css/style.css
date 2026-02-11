@@ -1,0 +1,55 @@
+.table-container {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+table thead {
+    background: #4c4cff;
+    color: white;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 14px;
+}
+
+table tr:hover {
+    background: #f5f5ff;
+}
+
+.btn-edit {
+    padding: 4px 10px;
+    background: #4c9cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-delete {
+    padding: 4px 10px;
+    background: #ff5e5e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-add {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 14px;
+    background: #4c4cff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
